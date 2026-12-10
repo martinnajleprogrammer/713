@@ -113,20 +113,20 @@
       "items": [
         {
           "name": "Fernet",
-          "price": 8000,
+          "price": 9000,
           "highlight": true
         },
         {
           "name": "Gancia, Campari, Cuba Libre, Destornillador",
-          "price": 8000
+          "price": 9
         },
         {
           "name": "Cynar Julep, Vermut",
-          "price": 8000
+          "price": 9000
         },
         {
           "name": "Negroni, Mojito",
-          "price": 8000
+          "price": 9000
         },
         {
           "name": "Gin Tonic Nacional",
@@ -134,15 +134,15 @@
         },
         {
           "name": "Gin Tonic Importado (Tanqueray ó similar)",
-          "price": 10000
+          "price": 11000
         },
         {
           "name": "Caipiroska, Caipirinha",
-          "price": 10000
+          "price": 11000
         },
         {
           "name": "Daiquiri",
-          "price": 10000
+          "price": 11000
         },
         {
           "name": "Vino Blanco Botella",
